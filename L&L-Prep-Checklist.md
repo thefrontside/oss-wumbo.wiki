@@ -1,5 +1,3 @@
-## L&L Prep Checklist
-
 ### Before pressing `Start broadcast`
 
 - [ ] Code/editor
