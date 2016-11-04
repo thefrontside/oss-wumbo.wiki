@@ -2,6 +2,7 @@
 
 - [ ] Code/editor
 - [ ] Browser/console
+- [ ] Enlarge fonts
 - [ ] Slides
 - [ ] Youtube live event (Don't press til ready!1)
 - [ ] Tweet the link
